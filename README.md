@@ -77,6 +77,7 @@ Java solutions for Data Structures and Algorithms problems with time and space c
 |  |
 | ------- |
 | [0079-word-search](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0079-word-search) |
+| [0199-binary-tree-right-side-view](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0662-maximum-width-of-binary-tree](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0662-maximum-width-of-binary-tree) |
 ## Matrix
 |  |
@@ -148,15 +149,18 @@ Java solutions for Data Structures and Algorithms problems with time and space c
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0102-binary-tree-level-order-traversal) |
+| [0199-binary-tree-right-side-view](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0662-maximum-width-of-binary-tree](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0662-maximum-width-of-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0102-binary-tree-level-order-traversal) |
+| [0199-binary-tree-right-side-view](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0662-maximum-width-of-binary-tree](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0662-maximum-width-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0102-binary-tree-level-order-traversal) |
+| [0199-binary-tree-right-side-view](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0662-maximum-width-of-binary-tree](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0662-maximum-width-of-binary-tree) |
 <!---LeetCode Topics End-->
