@@ -82,6 +82,7 @@ Java solutions for Data Structures and Algorithms problems with time and space c
 |  |
 | ------- |
 | [0079-word-search](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0079-word-search) |
+| [0094-binary-tree-inorder-traversal](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0543-diameter-of-binary-tree) |
@@ -98,6 +99,7 @@ Java solutions for Data Structures and Algorithms problems with time and space c
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0085-maximal-rectangle) |
+| [0094-binary-tree-inorder-traversal](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0402-remove-k-digits](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0402-remove-k-digits) |
 | [0503-next-greater-element-ii](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0735-asteroid-collision) |
@@ -157,6 +159,7 @@ Java solutions for Data Structures and Algorithms problems with time and space c
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0102-binary-tree-level-order-traversal](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0199-binary-tree-right-side-view) |
@@ -176,6 +179,7 @@ Java solutions for Data Structures and Algorithms problems with time and space c
 ## Binary Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0102-binary-tree-level-order-traversal](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0199-binary-tree-right-side-view) |
