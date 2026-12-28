@@ -83,6 +83,7 @@ Java solutions for Data Structures and Algorithms problems with time and space c
 | ------- |
 | [0079-word-search](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0543-diameter-of-binary-tree) |
@@ -122,6 +123,7 @@ Java solutions for Data Structures and Algorithms problems with time and space c
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0085-maximal-rectangle) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0907-sum-of-subarray-minimums](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0907-sum-of-subarray-minimums) |
 ## Range Minimum/Maximum Query
 |  |
@@ -162,6 +164,7 @@ Java solutions for Data Structures and Algorithms problems with time and space c
 | [0094-binary-tree-inorder-traversal](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0102-binary-tree-level-order-traversal](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0543-diameter-of-binary-tree) |
@@ -182,6 +185,7 @@ Java solutions for Data Structures and Algorithms problems with time and space c
 | [0094-binary-tree-inorder-traversal](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0102-binary-tree-level-order-traversal](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0543-diameter-of-binary-tree) |
@@ -191,6 +195,7 @@ Java solutions for Data Structures and Algorithms problems with time and space c
 ## DP on Trees
 |  |
 | ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Lifting
 |  |
