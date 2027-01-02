@@ -173,6 +173,7 @@ Java solutions for Data Structures and Algorithms problems with time and space c
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0450-delete-node-in-a-bst](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0662-maximum-width-of-binary-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0701-insert-into-a-binary-search-tree) |
@@ -198,6 +199,7 @@ Java solutions for Data Structures and Algorithms problems with time and space c
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0450-delete-node-in-a-bst](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0662-maximum-width-of-binary-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0701-insert-into-a-binary-search-tree) |
@@ -226,5 +228,6 @@ Java solutions for Data Structures and Algorithms problems with time and space c
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0450-delete-node-in-a-bst](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0450-delete-node-in-a-bst) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/adijain-dev/java-dsa-solutions/tree/master/0701-insert-into-a-binary-search-tree) |
 <!---LeetCode Topics End-->
